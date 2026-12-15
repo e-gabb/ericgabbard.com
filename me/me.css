@@ -1,0 +1,31 @@
+:root{--bg:#fcfcfa;--surface:#fff;--fg:#10191c;--muted:#6a7276;--rule:#e3e2db;--accent:#14655a;--on-accent:#fff;--err:#a3342b;
+  --sans:"IBM Plex Sans",ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1315;--surface:#141a1c;--fg:#e4e8e7;--muted:#8e9997;--rule:#242c2e;--accent:#5cbfad;--on-accent:#0e1315;--err:#e0857c}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--sans)}
+[hidden]{display:none!important}
+.panel{max-width:30rem;margin:0 auto;padding:max(3rem,env(safe-area-inset-top)) 16px 3rem}
+h1{font-size:1.5rem;margin:0 0 .25rem}
+.muted{color:var(--muted)}
+form{display:grid;gap:.6rem;margin-top:1.5rem}
+label{font-size:.9rem;color:var(--muted)}
+input[type=password]{font:inherit;padding:.7rem .8rem;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--fg)}
+.check{display:flex;gap:.5rem;align-items:center;color:var(--fg)}
+button,.ghost{font:inherit;cursor:pointer;border-radius:8px}
+button[type=submit]{padding:.7rem;border:0;background:var(--accent);color:var(--on-accent);font-weight:600}
+button:disabled{opacity:.6;cursor:progress}
+.ghost{background:none;border:1px solid var(--rule);color:var(--fg);padding:.35rem .75rem;text-decoration:none;font-size:.9rem}
+.msg{min-height:1.5em;margin:0;color:var(--muted)}
+.msg.err{color:var(--err)}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.items{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.items button{width:100%;text-align:left;padding:.85rem 1rem;border:1px solid var(--rule);background:var(--surface);color:var(--fg)}
+.items .t{display:block;font-weight:600}
+.items .s{display:block;font-size:.85rem;color:var(--muted)}
+#viewer{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--bg)}
+.vbar{display:flex;gap:.75rem;align-items:center;padding:.5rem 12px;padding-top:max(.5rem,env(safe-area-inset-top));border-bottom:1px solid var(--rule)}
+#vtitle{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#vbody{flex:1;min-height:0;overflow:auto}
+#vbody iframe{border:0;width:100%;height:100%;display:block;background:#fff}
+#vbody img,#vbody video{max-width:100%;display:block;margin:0 auto}
+#vbody pre{padding:16px;white-space:pre-wrap}

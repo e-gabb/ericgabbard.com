@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Locked</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/me/me.css?v=1">
+<script src="/me/me.js?v=1" defer></script>
+</head>
+<body>
+<main id="lock" class="panel">
+  <h1>Private</h1>
+  <p class="muted">Everything here is encrypted. Enter the password to open it on this device.</p>
+  <form id="unlock" autocomplete="on">
+    <input type="text" name="username" value="me.ericgabbard.com" autocomplete="username" hidden>
+    <label for="pw">Password</label>
+    <input id="pw" name="password" type="password" autocomplete="current-password" required autofocus>
+    <label class="check"><input id="remember" type="checkbox"> Remember on this device</label>
+    <button type="submit" id="go">Unlock</button>
+    <p id="msg" class="msg" role="status" aria-live="polite"></p>
+  </form>
+</main>
+
+<main id="home" class="panel" hidden>
+  <header class="bar">
+    <h1>Private</h1>
+    <button id="lockBtn" class="ghost" type="button">Lock</button>
+  </header>
+  <ul id="items" class="items"></ul>
+  <p id="empty" class="muted" hidden>Nothing here yet.</p>
+</main>
+
+<section id="viewer" hidden>
+  <header class="vbar">
+    <button id="back" class="ghost" type="button">&larr; Back</button>
+    <span id="vtitle"></span>
+    <a id="dl" class="ghost" download>Save</a>
+  </header>
+  <div id="vbody"></div>
+</section>
+</body>
+</html>
